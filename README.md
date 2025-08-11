@@ -14,7 +14,6 @@ This project is a responsive **Converse Chuck Taylor All Star Low Top** product 
 
 ##  Live Demo
 [View Live Website](https://lavanya-jain13.github.io/converse-sneakers/)  
-*(This will work after you enable GitHub Pages)*
 
 ---
 
