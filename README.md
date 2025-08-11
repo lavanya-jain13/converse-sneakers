@@ -4,7 +4,7 @@ This project is a responsive **Converse Chuck Taylor All Star Low Top** product 
 
 ---
 
-## 📌 Project Features
+##  Project Features
 - Clean and modern product card UI
 - Responsive design for both desktop and mobile views
 - Styled using CSS with hover and color options
@@ -12,7 +12,7 @@ This project is a responsive **Converse Chuck Taylor All Star Low Top** product 
 
 ---
 
-## 🔗 Live Demo
+##  Live Demo
 [View Live Website](https://lavanya-jain13.github.io)  
 *(This will work after you enable GitHub Pages)*
 
@@ -26,11 +26,11 @@ This project is a responsive **Converse Chuck Taylor All Star Low Top** product 
 ##  Screenshots
 
 ### Desktop View
-![Desktop Screenshot](screenshots/coverse.png)
+![Desktop Screenshot](screenshots/converse.png)
 
 ---
 
-## 🛠️ Technologies Used
+##  Technologies Used
 - HTML5
 - CSS3
 - Media Queries for responsiveness
