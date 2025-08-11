@@ -13,13 +13,13 @@ This project is a responsive **Converse Chuck Taylor All Star Low Top** product 
 ---
 
 ##  Live Demo
-[View Live Website](https://lavanya-jain13.github.io)  
+[View Live Website](https://lavanya-jain13.github.io/converse-sneakers/)  
 *(This will work after you enable GitHub Pages)*
 
 ---
 
 ##  Repository
-[GitHub Repo](https://github.com/lavanya-jain13/lavanya-jain13.github.io)
+[GitHub Repo](https://github.com/lavanya-jain13/converse-sneakers)
 
 ---
 
@@ -40,7 +40,7 @@ This project is a responsive **Converse Chuck Taylor All Star Low Top** product 
 ##  How to View Locally
 1. Clone the repository:
    ```bash
-   git clone https://github.com/lavanya-jain13/lavanya-jain13.github.io.git
+   git clone https://lavanya-jain13.github.io/converse-sneakers/
 
 ## Author
 Lavanya Jain
